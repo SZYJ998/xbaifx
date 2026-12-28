@@ -5,14 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - xiaohe
-  server: 158.247.197.93
-  port: 19999
+  server: 140.238.2.81
+  port: 39892
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
+    headers:
+      Host: www.bing.com
 - name: 🇰🇷 韩国 (South Korea) 02 - xiaohe
-  server: 141.164.37.134
+  server: 158.247.218.240
   port: 52014
   udp: true
   type: vless
@@ -25,7 +31,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 03 - xiaohe
-  server: 64.176.226.66
+  server: 158.247.197.93
   port: 52014
   udp: true
   type: vless
@@ -38,28 +44,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 04 - xiaohe
-  server: 140.238.2.81
-  port: 39892
-  udp: true
-  type: vmess
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-- name: 🇰🇷 韩国 (South Korea) 05 - xiaohe
-  server: 141.164.34.105
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 06 - xiaohe
   server: 158.247.225.206
   port: 1270
   udp: true
@@ -70,7 +54,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 07 - xiaohe
+- name: 🇰🇷 韩国 (South Korea) 05 - xiaohe
   server: 89.19.49.175
   port: 443
   udp: true
@@ -93,8 +77,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 03 - xiaohe
   - 🇰🇷 韩国 (South Korea) 04 - xiaohe
   - 🇰🇷 韩国 (South Korea) 05 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 06 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,7 +87,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 03 - xiaohe
   - 🇰🇷 韩国 (South Korea) 04 - xiaohe
   - 🇰🇷 韩国 (South Korea) 05 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 06 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 07 - xiaohe
 rules:
 - MATCH,PROXIES
